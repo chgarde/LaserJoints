@@ -5,18 +5,29 @@
 Test elements extra logic from svg xml lxml custom classes.
 """
 
+from inkex.paths import Path
 from inkex.tester import ComparisonMixin, TestCase
 from inkex.tester.inx import InxMixin
 from inkex.command import is_inkscape_available
 from inkex.tester.svg import svg_file
 
-from laserjoints import Laserjoints
+from laserjoints import Laserjoints, LaserPartMultiCurve, LaserSubPath
 
 Laserjoints.debugEn = False
 
 import sys
 
 sys.path.insert(0, ".")
+
+
+class LaserSubPathTestCase(TestCase):
+    def test_preserves_trailing_cubic_on_open_path(self):
+        for start, part_count in (("M 0,0", 1), ("M -10,0 L 0,0", 2)):
+            with self.subTest(start=start):
+                parts = LaserSubPath(Path(f"{start} C 0,10 10,10 10,0"))
+                self.assertEqual(len(parts), part_count)
+                self.assertIsInstance(parts[-1], LaserPartMultiCurve)
+                self.assertAlmostEqual(abs(parts[-1].point(1) - (10 + 0j)), 0)
 
 
 class LaserJointsBasicTestCase(InxMixin, TestCase):

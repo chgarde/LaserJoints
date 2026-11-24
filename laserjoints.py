@@ -715,13 +715,14 @@ class LaserSubPath(list):
                 )
                 continue
 
-            seg: Path.PathCommandProxy
-            if seg.command.letter != "C":
-                if len(curvelist) > 0:
-                    self.append(LaserPartMultiCurve(curvelist))
-                    curvelist = []
+            if curvelist:
+                self.append(LaserPartMultiCurve(curvelist))
+                curvelist = []
 
-                self.append(LaserPartNonCurve(seg))
+            self.append(LaserPartNonCurve(seg))
+
+        if curvelist:
+            self.append(LaserPartMultiCurve(curvelist))
 
     def get_new_path(self):
         newpath = []
