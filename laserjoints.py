@@ -83,15 +83,15 @@ class LaserJointsHelper:
                     newCmd = seg.command
                 tmpPath.append(newCmd)
 
-            # step 2 : remove zero-length lines and consecutive M or Z
+            # Remove collapsed segments and consecutive M or Z commands.
             for seg in tmpPath.proxy_iterator():
-                if (
-                    seg.command.letter in "LC"
-                    and seg.previous_end_point == seg.end_point
-                ) or (
-                    seg.command.letter in "MZ"
-                    and seg.command.letter == seg.next_command.letter
-                ):
+                letter = seg.command.letter
+                if letter in "LC" and seg.previous_end_point == seg.end_point:
+                    if letter == "L" or all(
+                        point == seg.end_point for point in seg.control_points
+                    ):
+                        continue
+                if letter in "MZ" and letter == seg.next_command.letter:
                     continue
                 newPath.append(seg.command)
         return newPath

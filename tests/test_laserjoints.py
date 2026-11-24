@@ -11,13 +11,27 @@ from inkex.tester.inx import InxMixin
 from inkex.command import is_inkscape_available
 from inkex.tester.svg import svg_file
 
-from laserjoints import Laserjoints, LaserPartMultiCurve, LaserSubPath
+from laserjoints import (
+    Laserjoints,
+    LaserJointsHelper,
+    LaserPartMultiCurve,
+    LaserSubPath,
+)
 
 Laserjoints.debugEn = False
 
 import sys
 
 sys.path.insert(0, ".")
+
+
+class LaserPathCleanupTestCase(TestCase):
+    def test_preserves_loop_and_removes_collapsed_cubic(self):
+        path = Path("M 0,0 C 0,0 0,0 0,0 C 10,0 0,10 0,0 L 20,0")
+
+        cleaned = LaserJointsHelper.cleanPath(path)
+
+        self.assertEqual(str(cleaned), str(Path("M 0,0 C 10,0 0,10 0,0 L 20,0")))
 
 
 class LaserSubPathTestCase(TestCase):
