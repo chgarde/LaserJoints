@@ -104,7 +104,7 @@ class LaserJointsComparisonsTestCaseCreateSlots(ComparisonMixin, TestCase):
     """Test input and output variations"""
 
     effect_class = Laserjoints
-    compare_file = ["svg/10_simple.svg","svg/15_start_points.svg","svg/20_slots.svg","svg/50_random.svg","svg/51_random.svg"]
+    compare_file = ["svg/10_simple.svg","svg/15_start_points.svg","svg/20_slots.svg","svg/25_transforms.svg", "svg/50_random.svg","svg/51_random.svg"]
     comparisons = [
         (
             "--tab=joints",

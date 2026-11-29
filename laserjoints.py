@@ -2343,7 +2343,7 @@ class Laserjoints(inkex.EffectExtension):
 
     def fix_path_direction(self):
         for node in self.all_path_nodes(self.selection):
-            dir = LaserJointsHelper.get_path_direction(node.path)
+            dir = LaserJointsHelper.get_path_direction(node.path.transform(node.composed_transform()))
             if dir is not None:
                 if dir == "CCW":
                     node.path = node.path.reverse()

@@ -1,0 +1,88 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!-- Created with Inkscape (http://www.inkscape.org/) -->
+
+<svg
+   width="500mm"
+   height="290mm"
+   viewBox="0 0 500 290"
+   version="1.1"
+   id="svg5"
+   inkscape:version="1.4.4 (1:1.4.4+202605061436+dcaf3e7d9e)"
+   sodipodi:docname="25_transforms.svg"
+   xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
+   xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
+   xmlns="http://www.w3.org/2000/svg"
+   xmlns:svg="http://www.w3.org/2000/svg">
+  <sodipodi:namedview
+     id="namedview7"
+     pagecolor="#ffffff"
+     bordercolor="#000000"
+     borderopacity="0.25"
+     inkscape:showpageshadow="2"
+     inkscape:pageopacity="0.0"
+     inkscape:pagecheckerboard="0"
+     inkscape:deskcolor="#d1d1d1"
+     inkscape:document-units="mm"
+     showgrid="true"
+     inkscape:zoom="0.66229387"
+     inkscape:cx="505.0628"
+     inkscape:cy="516.38708"
+     inkscape:window-width="1920"
+     inkscape:window-height="1031"
+     inkscape:window-x="0"
+     inkscape:window-y="25"
+     inkscape:window-maximized="1"
+     inkscape:current-layer="svg5" />
+  <defs
+     id="defs2">
+    <rect
+       x="714.18447"
+       y="147.97057"
+       width="419.75324"
+       height="326.46929"
+       id="rect872" />
+  </defs>
+  <g
+     inkscape:label="Layer 1"
+     inkscape:groupmode="layer"
+     id="layer1">
+    <g
+       id="L1F07"
+       class="laserFlag"
+       transform="translate(119.412,124.44294)"
+       style="display:inline;opacity:0.75">
+      <rect
+         x="-2.5"
+         y="-2.5"
+         width="5"
+         height="5"
+         style="fill:none;stroke:none"
+         id="rect63" />
+      <circle
+         r="5"
+         style="fill:#99c1f1"
+         id="circle63"
+         cx="0"
+         cy="0" />
+      <text
+         style="font-weight:bold;font-size:4px;font-family:Arial;dominant-baseline:middle;text-anchor:middle;fill:#ffffff"
+         id="text64">F07</text>
+    </g>
+    <path
+       d="m 215.45 305.725 h 193 v -50 l -193 -89.997 v 139.997 z"
+       stroke="#000000"
+       stroke-width="0.2"
+       id="path3"
+       style="display:inline;fill:none;stroke-linecap:round;stroke-linejoin:round;stroke-width:0.1;stroke-dasharray:none"
+       sodipodi:nodetypes="ssssccsscsss"
+       transform="matrix(0,-1,-1,0,330.6222,432.98028)" />
+  </g>
+  <text
+     xml:space="preserve"
+     transform="matrix(1.4224315,0,0,1.4224315,-1080.726,-189.98951)"
+     id="text872"
+     style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:7.55906px;line-height:1.6;font-family:'Andale Mono';-inkscape-font-specification:'Andale Mono, Normal';font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-variant-east-asian:normal;text-align:center;letter-spacing:0px;writing-mode:lr-tb;direction:ltr;white-space:pre;shape-inside:url(#rect872);fill:#000000;fill-opacity:0.678431;stroke:none;stroke-width:0.0703021;stroke-linecap:round;stroke-linejoin:round;paint-order:stroke fill markers"><tspan
+       x="860.55411"
+       y="156.11224"
+       id="tspan1">Path with diagonal transform</tspan></text>
+</svg>
